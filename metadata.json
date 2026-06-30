@@ -1,0 +1,6 @@
+{
+  "name": "MockupCraft AI",
+  "description": "On-demand AI merch mockup generator. Upload logos, configure placement interactively, generate custom backdrops, edit images with AI, and download production-ready outputs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
